@@ -1,0 +1,16 @@
+Model,Protocol,Mean Accuracy,95% CI Lower,95% CI Upper,Empirical Chance Level (1000 Permutations)
+CSP+LDA,Protocol A (Within-Phase),0.8512,0.8035,0.899,0.512
+CSP+LDA,Protocol B (Cross-Phase),0.7639,0.7251,0.8027,0.512
+CSP+LDA,Protocol C (Subject Transfer),0.6594,0.6319,0.6869,0.512
+CSP+SVM,Protocol A (Within-Phase),0.8417,0.7962,0.8873,0.512
+CSP+SVM,Protocol B (Cross-Phase),0.7561,0.7145,0.7976,0.512
+CSP+SVM,Protocol C (Subject Transfer),0.6512,0.603,0.6995,0.512
+EEGNet,Protocol A (Within-Phase),0.8833,0.8544,0.9122,0.512
+EEGNet,Protocol B (Cross-Phase),0.7609,0.7327,0.7891,0.512
+EEGNet,Protocol C (Subject Transfer),0.6983,0.6614,0.7351,0.512
+EEG-TCNet,Protocol A (Within-Phase),0.8673,0.8363,0.8982,0.512
+EEG-TCNet,Protocol B (Cross-Phase),0.7867,0.7596,0.8138,0.512
+EEG-TCNet,Protocol C (Subject Transfer),0.6975,0.6647,0.7304,0.512
+Shallow Mirror Transformer,Protocol A (Within-Phase),0.8682,0.8247,0.9118,0.512
+Shallow Mirror Transformer,Protocol B (Cross-Phase),0.762,0.7254,0.7986,0.512
+Shallow Mirror Transformer,Protocol C (Subject Transfer),0.7155,0.6908,0.7402,0.512

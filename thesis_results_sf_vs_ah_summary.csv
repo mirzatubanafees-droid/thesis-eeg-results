@@ -1,0 +1,7 @@
+contrast,n,mean_sd,median_iqr,p_ttest,p_wilcoxon,rho_duration,p_rho_duration,rho_age,p_rho_age
+mu_contra_erd_pct__delta_post_pre__diff_SF_minus_AH,24,3.93 ± 23.40,2.52 (20.68),0.4188,0.5838,-0.101,0.6403,-0.148,0.4904
+mu_contra_erd_pct__delta_follow_pre__diff_SF_minus_AH,19,-66.42 ± 252.28,-11.98 (18.42),0.2662,0.0446,0.427,0.0685,0.071,0.7741
+beta_contra_erd_pct__delta_post_pre__diff_SF_minus_AH,24,1.50 ± 26.55,-0.63 (15.68),0.7837,0.6431,0.26,0.2196,-0.105,0.6249
+beta_contra_erd_pct__delta_follow_pre__diff_SF_minus_AH,19,-40.19 ± 147.89,-8.24 (16.25),0.2516,0.0108,0.3,0.2113,0.033,0.8945
+mu_focality__delta_post_pre__diff_SF_minus_AH,24,0.28 ± 1.52,0.16 (2.00),0.3785,0.4223,-0.198,0.3549,-0.049,0.8206
+mu_laterality_idx__delta_post_pre__diff_SF_minus_AH,24,0.02 ± 0.24,0.00 (0.35),0.6737,0.6634,0.14,0.5148,0.145,0.4995

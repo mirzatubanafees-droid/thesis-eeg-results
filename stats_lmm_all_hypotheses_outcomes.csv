@@ -1,0 +1,133 @@
+hypothesis,outcome,term,is_target,coef,se,p_uncorr,method,converged,resid_shapiro_p,p_holm
+H1_condition,mu_contra_erd_pct_mean,C(condition_label)[T.2],True,-103.67970156026375,14.480927710267508,8.082923184901532e-13,powell,True,1.6070753255215367e-25,4.3647785198468275e-11
+H1_condition,mu_contra_erd_pct_mean,C(condition_label)[T.3],True,-89.33609526146415,14.480927710267506,6.862569658039312e-10,powell,True,1.6070753255215367e-25,3.637161918760836e-08
+H1_condition,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,14.161485893795467,15.066021368901227,0.3472371101852394,powell,True,1.6070753255215367e-25,
+H1_condition,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,1.7162182031445807,13.969071447929348,0.902219203289124,powell,True,1.6070753255215367e-25,
+H2_longitudinal,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]",True,14.16148589379547,15.066021368901225,0.3472371101852394,powell,True,1.6070753255215367e-25,1.0
+H2_longitudinal,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]",True,1.7162182031445778,13.969071447929347,0.9022192032891241,powell,True,1.6070753255215367e-25,1.0
+H2_longitudinal,mu_contra_erd_pct_mean,C(condition_label)[T.2],False,-103.67970156026375,14.480927710267506,8.082923184901532e-13,powell,True,1.6070753255215367e-25,
+H2_longitudinal,mu_contra_erd_pct_mean,C(condition_label)[T.3],False,-89.33609526146415,14.480927710267506,6.862569658039312e-10,powell,True,1.6070753255215367e-25,
+H3_phase_x_condition,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,-19.059512106770217,25.60706523031155,0.4566909042051923,powell,True,7.191063892340441e-25,
+H3_phase_x_condition,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,1.6013271058433238,23.95853001675373,0.9467111074779226,powell,True,7.191063892340441e-25,
+H3_phase_x_condition,mu_contra_erd_pct_mean,C(condition_label)[T.2],False,-109.72436854559864,23.958530016753734,4.655050357607976e-06,powell,True,7.191063892340441e-25,
+H3_phase_x_condition,mu_contra_erd_pct_mean,C(condition_label)[T.3],False,-111.74389665373049,23.95853001675374,3.1003877705557247e-06,powell,True,7.191063892340441e-25,
+H3_phase_x_condition,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.2]",True,18.61434209939933,36.04272311711163,0.6055386457206087,powell,True,7.191063892340441e-25,1.0
+H3_phase_x_condition,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.2]",True,2.1383411720351946,33.88247808421604,0.9496784887615684,powell,True,7.191063892340441e-25,1.0
+H3_phase_x_condition,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.3]",True,81.28266960026255,36.042723117111635,0.02412230906496739,powell,True,7.191063892340441e-25,1.0
+H3_phase_x_condition,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.3]",True,-1.7936678801312846,33.88247808421605,0.9577813717518485,powell,True,7.191063892340441e-25,1.0
+H4_covariates,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,16.267295113839864,15.034783750027653,0.2792626033026846,powell,True,2.9806835114847036e-25,
+H4_covariates,mu_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,1.7162182031444673,13.952029241406093,0.9021003662547952,powell,True,2.9806835114847036e-25,
+H4_covariates,mu_contra_erd_pct_mean,C(condition_label)[T.2],False,-103.67970156026404,14.463261041326291,7.583102518263252e-13,powell,True,2.9806835114847036e-25,
+H4_covariates,mu_contra_erd_pct_mean,C(condition_label)[T.3],False,-89.33609526146444,14.463261041326293,6.543033319672186e-10,powell,True,2.9806835114847036e-25,
+H4_covariates,mu_contra_erd_pct_mean,age_c,True,1.123175172667622,0.7930098992782951,0.156674678408019,powell,True,2.9806835114847036e-25,1.0
+H4_covariates,mu_contra_erd_pct_mean,duration_c,True,-5.279852979457874,2.5915642285859954,0.04161770104608858,powell,True,2.9806835114847036e-25,1.0
+H1_condition,beta_contra_erd_pct_mean,C(condition_label)[T.2],True,-92.74547260903849,9.085061040997376,1.8152209627443692e-24,powell,True,4.288712114881576e-22,1.0165237391368468e-22
+H1_condition,beta_contra_erd_pct_mean,C(condition_label)[T.3],True,-84.16088946691767,9.085061040997376,1.975476126704207e-20,powell,True,4.288712114881576e-22,1.086511869687314e-18
+H1_condition,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,8.130206098992703,9.370143381999865,0.3855742076089559,powell,True,4.288712114881576e-22,
+H1_condition,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,0.2732466293421803,8.763932071873267,0.9751271521280831,powell,True,4.288712114881576e-22,
+H2_longitudinal,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]",True,8.130206098992698,9.370143381999869,0.38557420760895633,powell,True,4.288712114881576e-22,1.0
+H2_longitudinal,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]",True,0.2732466293421711,8.763932071873267,0.9751271521280839,powell,True,4.288712114881576e-22,1.0
+H2_longitudinal,beta_contra_erd_pct_mean,C(condition_label)[T.2],False,-92.74547260903849,9.085061040997378,1.8152209627444082e-24,powell,True,4.288712114881576e-22,
+H2_longitudinal,beta_contra_erd_pct_mean,C(condition_label)[T.3],False,-84.16088946691767,9.085061040997376,1.975476126704207e-20,powell,True,4.288712114881576e-22,
+H3_phase_x_condition,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,-12.43918630076193,16.02931162235592,0.4377327607548813,lbfgs,True,2.6481940523110822e-21,
+H3_phase_x_condition,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,-3.2129200306529024,15.041334377482892,0.8308542806807904,lbfgs,True,2.6481940523110822e-21,
+H3_phase_x_condition,beta_contra_erd_pct_mean,C(condition_label)[T.2],False,-97.77853118610707,15.041334377482883,7.997084317911946e-11,lbfgs,True,2.6481940523110822e-21,
+H3_phase_x_condition,beta_contra_erd_pct_mean,C(condition_label)[T.3],False,-100.39436827929381,15.041334377482885,2.4796607671173383e-11,lbfgs,True,2.6481940523110822e-21,
+H3_phase_x_condition,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.2]",True,10.192305555451604,22.627876163537845,0.6523994203450527,lbfgs,True,2.6481940523110822e-21,1.0
+H3_phase_x_condition,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.2]",True,5.981713296250959,21.27165907282495,0.7785525783466923,lbfgs,True,2.6481940523110822e-21,1.0
+H3_phase_x_condition,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.3]",True,51.58948421155729,22.627876163537845,0.022613123672536026,lbfgs,True,2.6481940523110822e-21,1.0
+H3_phase_x_condition,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.3]",True,4.476786683734298,21.271659072824953,0.8333103806165718,lbfgs,True,2.6481940523110822e-21,1.0
+H4_covariates,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,10.158074314384342,9.337365569334857,0.27664141648521523,powell,True,9.334200360607982e-22,
+H4_covariates,beta_contra_erd_pct_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,0.27324662934227933,8.743810730400858,0.9750699330995545,powell,True,9.334200360607982e-22,
+H4_covariates,beta_contra_erd_pct_mean,C(condition_label)[T.2],False,-92.7454726090384,9.064202411103347,1.4245478300274326e-24,powell,True,9.334200360607982e-22,
+H4_covariates,beta_contra_erd_pct_mean,C(condition_label)[T.3],False,-84.16088946691757,9.064202411103347,1.6174569809604267e-20,powell,True,9.334200360607982e-22,
+H4_covariates,beta_contra_erd_pct_mean,age_c,True,0.5782282018408403,0.38978967146250665,0.13795849230512316,powell,True,9.334200360607982e-22,1.0
+H4_covariates,beta_contra_erd_pct_mean,duration_c,True,-3.490835756096591,1.2724017464663433,0.006078782053347182,powell,True,9.334200360607982e-22,0.30393910266735913
+H1_condition,mu_focality_mean,C(condition_label)[T.2],True,-8.767601867347015,0.4261311791027447,4.6078034157601825e-94,powell,True,0.002228180533629805,2.626447946983304e-92
+H1_condition,mu_focality_mean,C(condition_label)[T.3],True,-9.12635681157158,0.4261311791027446,9.32181781971078e-102,powell,True,0.002228180533629805,5.406654335432252e-100
+H1_condition,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,-0.1781315592472307,0.4438703899425181,0.6881886960854263,powell,True,0.002228180533629805,
+H1_condition,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,0.14211629754320954,0.4110687523739219,0.7295502113013597,powell,True,0.002228180533629805,
+H2_longitudinal,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]",True,-0.17813155924723056,0.4438703899425181,0.6881886960854264,powell,True,0.002228180533629805,1.0
+H2_longitudinal,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]",True,0.1421162975432094,0.4110687523739219,0.7295502113013599,powell,True,0.002228180533629805,1.0
+H2_longitudinal,mu_focality_mean,C(condition_label)[T.2],False,-8.767601867347015,0.4261311791027447,4.6078034157601825e-94,powell,True,0.002228180533629805,
+H2_longitudinal,mu_focality_mean,C(condition_label)[T.3],False,-9.12635681157158,0.4261311791027446,9.32181781971078e-102,powell,True,0.002228180533629805,
+H3_phase_x_condition,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,-0.7926355704610742,0.7667505997837343,0.30124869861305414,powell,True,0.0012130968409841249,
+H3_phase_x_condition,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,-0.006534040012844301,0.7172161962629644,0.9927311491882305,powell,True,0.0012130968409841249,
+H3_phase_x_condition,mu_focality_mean,C(condition_label)[T.2],False,-9.093626598673458,0.7172161962629652,7.725355592336478e-37,powell,True,0.0012130968409841249,
+H3_phase_x_condition,mu_focality_mean,C(condition_label)[T.3],False,-9.481599260913239,0.7172161962629652,6.726251832256739e-40,powell,True,0.0012130968409841249,
+H3_phase_x_condition,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.2]",True,0.691834717114292,1.0789653939092814,0.5213914813322755,powell,True,0.0012130968409841249,1.0
+H3_phase_x_condition,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.2]",True,0.36244989057080884,1.0142968719087277,0.7208365161731526,powell,True,0.0012130968409841249,1.0
+H3_phase_x_condition,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.3]",True,1.1472219566081452,1.0789653939092814,0.28766355028262525,powell,True,0.0012130968409841249,1.0
+H3_phase_x_condition,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.3]",True,0.0835011220973158,1.0142968719087277,0.934388955167806,powell,True,0.0012130968409841249,1.0
+H4_covariates,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,-0.20017269021458955,0.4435687291339232,0.6517893917348285,powell,True,0.0016700755475962472,
+H4_covariates,mu_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,0.14211629754318397,0.4107065467827942,0.7293210635604019,powell,True,0.0016700755475962472,
+H4_covariates,mu_focality_mean,C(condition_label)[T.2],False,-8.767601867347047,0.4257557015342515,3.168867828583521e-94,powell,True,0.0016700755475962472,
+H4_covariates,mu_focality_mean,C(condition_label)[T.3],False,-9.126356811571611,0.4257557015342515,6.2139030498327015e-102,powell,True,0.0016700755475962472,
+H4_covariates,mu_focality_mean,age_c,True,0.06569935769322845,0.022969509561721255,0.004232596260836021,powell,True,0.0016700755475962472,0.2158624093026371
+H4_covariates,mu_focality_mean,duration_c,True,0.028505274159331278,0.07512411592206943,0.7043593765512086,powell,True,0.0016700755475962472,1.0
+H1_condition,beta_focality_mean,C(condition_label)[T.2],True,-14.206758082663567,0.5455537479258747,1.7018967693784956e-149,powell,True,0.00018367726359843088,1.0041190939333125e-147
+H1_condition,beta_focality_mean,C(condition_label)[T.3],True,-14.398015638619492,0.5455537479258747,1.7125386453600315e-153,powell,True,0.00018367726359843088,1.027523187216019e-151
+H1_condition,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,-0.25566039286349135,0.5320240171088825,0.6308413676282281,powell,True,0.00018367726359843088,
+H1_condition,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,0.07017980052598706,0.5262701006413215,0.8939140579353128,powell,True,0.00018367726359843088,
+H2_longitudinal,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]",True,-0.2556603928634917,0.5320240171088831,0.6308413676282281,powell,True,0.00018367726359843178,1.0
+H2_longitudinal,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]",True,0.07017980052598634,0.5262701006413215,0.8939140579353139,powell,True,0.00018367726359843178,1.0
+H2_longitudinal,beta_focality_mean,C(condition_label)[T.2],False,-14.206758082663567,0.5455537479258747,1.7018967693784956e-149,powell,True,0.00018367726359843178,
+H2_longitudinal,beta_focality_mean,C(condition_label)[T.3],False,-14.398015638619492,0.5455537479258749,1.7125386453604212e-153,powell,True,0.00018367726359843178,
+H3_phase_x_condition,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,-1.3015346109848338,0.9598687149006229,0.17511486939659582,powell,True,0.00012195430048752225,
+H3_phase_x_condition,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,0.1762599388865528,0.9142969292924623,0.8471297452883741,powell,True,0.00012195430048752225,
+H3_phase_x_condition,beta_focality_mean,C(condition_label)[T.2],False,-14.634179767902515,0.9142969292924612,1.1614985301005145e-57,powell,True,0.00012195430048752225,
+H3_phase_x_condition,beta_focality_mean,C(condition_label)[T.3],False,-14.746370975418904,0.9142969292924612,1.6050224897366234e-58,powell,True,0.00012195430048752225,
+H3_phase_x_condition,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.2]",True,1.4118652928372035,1.3754496225882649,0.3046675220444788,powell,True,0.00012195430048752225,1.0
+H3_phase_x_condition,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.2]",True,0.07549218112928019,1.2930111174414745,0.9534421308072031,powell,True,0.00012195430048752225,1.0
+H3_phase_x_condition,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.3]",True,1.7257573618223188,1.3754496225882649,0.20959277612886307,powell,True,0.00012195430048752225,1.0
+H3_phase_x_condition,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.3]",True,-0.3937325962109741,1.2930111174414747,0.7607406827163302,powell,True,0.00012195430048752225,1.0
+H4_covariates,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,-0.2735686716475109,0.553329029225467,0.6210201414831282,powell,True,0.0004353778451216086,
+H4_covariates,beta_focality_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,0.07017980052596906,0.5253344517830972,0.8937262335070357,powell,True,0.0004353778451216086,
+H4_covariates,beta_focality_mean,C(condition_label)[T.2],False,-14.206758082663578,0.5445838149186133,5.071757190209688e-150,powell,True,0.0004353778451216086,
+H4_covariates,beta_focality_mean,C(condition_label)[T.3],False,-14.398015638619503,0.5445838149186132,4.9389512670781754e-154,powell,True,0.0004353778451216086,
+H4_covariates,beta_focality_mean,age_c,True,0.029386335290892036,0.023199309088183816,0.20526611910065218,powell,True,0.0004353778451216086,1.0
+H4_covariates,beta_focality_mean,duration_c,True,0.05160395518376654,0.07587990563577564,0.49645757096964915,powell,True,0.0004353778451216086,1.0
+H1_condition,mu_laterality_idx_mean,C(condition_label)[T.2],True,-0.019618652049616662,0.04189378127868208,0.6395735796115376,lbfgs,True,0.001335132527648792,1.0
+H1_condition,mu_laterality_idx_mean,C(condition_label)[T.3],True,-0.06094606405566263,0.04189378127868208,0.14573130761223735,lbfgs,True,0.001335132527648792,1.0
+H1_condition,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,0.014839411414713235,0.04302634983911066,0.7301761318392905,lbfgs,True,0.001335132527648792,
+H1_condition,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,0.02409850567327219,0.040412964943599194,0.5509706218832383,lbfgs,True,0.001335132527648792,
+H2_longitudinal,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]",True,0.014839411414713222,0.04302634983911066,0.7301761318392908,lbfgs,True,0.0013351325276491203,1.0
+H2_longitudinal,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]",True,0.024098505673272187,0.040412964943599194,0.5509706218832384,lbfgs,True,0.0013351325276491203,1.0
+H2_longitudinal,mu_laterality_idx_mean,C(condition_label)[T.2],False,-0.019618652049616638,0.04189378127868208,0.639573579611538,lbfgs,True,0.0013351325276491203,
+H2_longitudinal,mu_laterality_idx_mean,C(condition_label)[T.3],False,-0.060946064055662594,0.04189378127868208,0.1457313076122375,lbfgs,True,0.0013351325276491203,
+H3_phase_x_condition,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,0.03117554260504835,0.07495905728238327,0.6774824895010618,powell,True,0.0011727880111412358,
+H3_phase_x_condition,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,0.033596528571792905,0.07044527384952767,0.633421429142516,powell,True,0.0011727880111412358,
+H3_phase_x_condition,mu_laterality_idx_mean,C(condition_label)[T.2],False,-0.030888203891688063,0.07044527384952771,0.6610449474028293,powell,True,0.0011727880111412358,
+H3_phase_x_condition,mu_laterality_idx_mean,C(condition_label)[T.3],False,-0.0321722119035793,0.07044527384952773,0.6478881670889486,powell,True,0.0011727880111412358,
+H3_phase_x_condition,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.2]",True,0.044508825870305475,0.10597643087836076,0.6744942433320364,powell,True,0.0011727880111412358,1.0
+H3_phase_x_condition,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.2]",True,-0.003775321588209022,0.09962466168308887,0.9697710391974446,powell,True,0.0011727880111412358,1.0
+H3_phase_x_condition,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.3]",True,-0.07024200861121575,0.10597643087836078,0.5074536356277322,powell,True,0.0011727880111412358,1.0
+H3_phase_x_condition,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.3]",True,-0.02471874710735335,0.09962466168308887,0.8040425242182405,powell,True,0.0011727880111412358,1.0
+H4_covariates,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,0.017730146717159122,0.04292435914551804,0.6795658818910424,powell,True,0.005162319387144222,
+H4_covariates,mu_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,0.024098505673272128,0.04018885830469251,0.5487518444556114,powell,True,0.005162319387144222,
+H4_covariates,mu_laterality_idx_mean,C(condition_label)[T.2],False,-0.019618652049616627,0.04166146289950453,0.6377075340150644,powell,True,0.005162319387144222,
+H4_covariates,mu_laterality_idx_mean,C(condition_label)[T.3],False,-0.060946064055662566,0.04166146289950452,0.14349796295064604,powell,True,0.005162319387144222,
+H4_covariates,mu_laterality_idx_mean,age_c,True,0.0013563734295073773,0.0017915150152925535,0.4489841319198714,powell,True,0.005162319387144222,1.0
+H4_covariates,mu_laterality_idx_mean,duration_c,True,0.009181618775564865,0.005848753532599634,0.11645188042183004,powell,True,0.005162319387144222,1.0
+H1_condition,beta_laterality_idx_mean,C(condition_label)[T.2],True,-0.14498590527493876,0.06177060263235086,0.018916786165682466,powell,True,0.0004279557216117481,0.9269225221184408
+H1_condition,beta_laterality_idx_mean,C(condition_label)[T.3],True,-0.19633374795158412,0.06177060263235086,0.0014807322000857355,powell,True,0.0004279557216117481,0.07699807440445824
+H1_condition,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,-0.021110035785839653,0.06388127246130496,0.7410544166055152,powell,True,0.0004279557216117481,
+H1_condition,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,-0.04049398845631582,0.05954534223889302,0.4964709044635609,powell,True,0.0004279557216117481,
+H2_longitudinal,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]",True,-0.02111003578583403,0.0638812724613018,0.7410544166055694,powell,True,0.0004279557216140536,1.0
+H2_longitudinal,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]",True,-0.04049398845631525,0.05954534223888917,0.49647090446353903,powell,True,0.0004279557216140536,1.0
+H2_longitudinal,beta_laterality_idx_mean,C(condition_label)[T.2],False,-0.14498590527493954,0.061770602632346856,0.018916786165674097,powell,True,0.0004279557216140536,
+H2_longitudinal,beta_laterality_idx_mean,C(condition_label)[T.3],False,-0.19633374795158492,0.06177060263234685,0.001480732200084617,powell,True,0.0004279557216140536,
+H3_phase_x_condition,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,-0.16577773748406263,0.11041565335207514,0.13325289348799663,powell,True,0.000143180458250972,
+H3_phase_x_condition,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,-0.1966154519579785,0.10464597405285295,0.060263197901869583,powell,True,0.000143180458250972,
+H3_phase_x_condition,beta_laterality_idx_mean,C(condition_label)[T.2],False,-0.27261299816849155,0.10348113554179729,0.00842806223139199,powell,True,0.000143180458250972,
+H3_phase_x_condition,beta_laterality_idx_mean,C(condition_label)[T.3],False,-0.3570754823734265,0.10348113554179734,0.0005592722985194538,powell,True,0.000143180458250972,
+H3_phase_x_condition,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.2]",True,0.19827604975895644,0.15469086995395492,0.19992802889959616,powell,True,0.000143180458250972,1.0
+H3_phase_x_condition,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.2]",True,0.1976010214762907,0.1463466481365147,0.17694356169403358,powell,True,0.000143180458250972,1.0
+H3_phase_x_condition,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]:C(condition_label)[T.3]",True,0.23135139901846957,0.15469086995395495,0.1347651142518289,powell,True,0.000143180458250972,1.0
+H3_phase_x_condition,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]:C(condition_label)[T.3]",True,0.2638614109123178,0.14634664813651474,0.07138992706669534,powell,True,0.000143180458250972,1.0
+H4_covariates,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.follow]",False,-0.021449749172422476,0.06413936320493215,0.7380595518728625,powell,True,0.0005315959521799839,
+H4_covariates,beta_laterality_idx_mean,"C(phase, Treatment(reference='pre'))[T.post]",False,-0.040769670507477214,0.059540071465022104,0.4935058620955475,powell,True,0.0005315959521799839,
+H4_covariates,beta_laterality_idx_mean,C(condition_label)[T.2],False,-0.1456432470576472,0.061772110340601274,0.018386027267787434,powell,True,0.0005315959521799839,
+H4_covariates,beta_laterality_idx_mean,C(condition_label)[T.3],False,-0.1969910897342926,0.06177211034060127,0.0014276723794013123,powell,True,0.0005315959521799839,
+H4_covariates,beta_laterality_idx_mean,age_c,True,0.002031231455224971,0.003891657446087069,0.6017085700080956,powell,True,0.0005315959521799839,1.0
+H4_covariates,beta_laterality_idx_mean,duration_c,True,0.0022894907933285603,0.012779956621612873,0.8578222841108081,powell,True,0.0005315959521799839,1.0
